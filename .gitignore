@@ -1,0 +1,11 @@
+# Security
+.env
+.cache
+
+# Virtual Environments
+env/
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc

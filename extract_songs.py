@@ -47,13 +47,13 @@ with open('my_liked_songs.csv', mode='w', newline='', encoding='utf-8') as file:
     except SpotifyException as e:
         # 5. Catch the specific 403 Premium Error and print a clean message
         if e.http_status == 403:
-            print("\n❌ SCRIPT HALTED: Premium Account Required")
+            print("\n SCRIPT HALTED: Premium Account Required")
             print("Spotify's Developer Policy now requires the app owner to have an active Spotify Premium subscription to fetch user data.")
             print("Please upgrade your account or use an account with Premium to run this script.")
         else:
             # Catch any other Spotify errors just in case
-            print(f"\n❌ An unexpected Spotify error occurred: {e.msg}")
+            print(f"\n An unexpected Spotify error occurred: {e.msg}")
     
     except Exception as e:
         # Catch any non-Spotify errors (like internet disconnecting)
-        print(f"\n❌ A general error occurred: {e}")
+        print(f"\n A general error occurred: {e}")

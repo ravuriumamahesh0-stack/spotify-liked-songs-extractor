@@ -22,6 +22,15 @@ A Python script that securely authenticates with the Spotify Web API using OAuth
 ## ⚠️ Important Note on API Access
 *As of recent Spotify Developer Policy updates, the Web API now strictly requires the app owner to have an active **Spotify Premium** subscription to successfully fetch user data (preventing `403 Forbidden` errors). This script is fully functional and architecturally complete, but requires a Premium account to execute the final data pull.*
 
+## 📊 Sample Output
+When the script runs successfully, it generates a `my_liked_songs.csv` file structured like this:
+
+| Song Name | Artist | Album |
+| :--- | :--- | :--- |
+| Shape of You | Ed Sheeran | ÷ (Divide) |
+| Blinding Lights | The Weeknd | After Hours |
+| Bohemian Rhapsody | Queen | A Night At The Opera |
+
 ## 💻 How to Run Locally
 
 1. **Clone the repository:**
